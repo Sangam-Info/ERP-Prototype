@@ -1,4 +1,4 @@
-# Gark Polyplast ERP — Prototype
+# Polyveda Industries ERP — Prototype
 
 A standalone demo ERP for a HDPE / DWC / PLB duct / sprinkler pipe manufacturer,
 built by Sangam InfoAnalytics.
